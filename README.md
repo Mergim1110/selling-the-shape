@@ -59,3 +59,7 @@ Battery of 1 MW and 2 MWh, round trip efficiency 85%, at most two full cycles a 
 ## Data licence and attribution
 
 Market data: Bundesnetzagentur | SMARD.de, licence CC BY 4.0. Official market values: transmission system operators, netztransparenz.de. All sources with dates are listed in Appendix B of the note and in `data_ref/README_sources.txt`.
+
+## Code licence
+
+The code in `scripts/` is released under the MIT License (see `LICENSE`). Third party data is not covered and stays under the terms of its sources.
